@@ -4,5 +4,6 @@
 * talal2: Talal Khan
 
 ## Project Part 2
+* [[User Stories]]
 
 ## Project Part 3
