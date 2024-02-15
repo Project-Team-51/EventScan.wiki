@@ -2,11 +2,11 @@
 
 ## Members:
 * talal2: Talal Khan
-* adzaiane alec-zaiane
-* afaisal2 abdullahf128
-* sobaia sobaia
-* mirimaad dottemeod
-* bern bern-kairo
+* adzaiane: alec-zaiane
+* afaisal2: abdullahf128
+* sobaia: sobaia
+* mirimaad: dottemeod
+* bern: bern-kairo
 
 ## Project Part 2
 * [[User Stories]]
