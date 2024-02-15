@@ -17,4 +17,4 @@
 
 ## Project Part 4
 
-## [[Group Meetings]]
+## [Group Meetings](Meetings)
