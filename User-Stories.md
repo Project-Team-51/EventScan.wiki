@@ -50,7 +50,7 @@ US 02.06.01 As an attendee, I do not want to login to the app. No username, no p
 # Both
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.
 
-# Administrator:
+# Administrator
 US 04.01.01 As an administrator, I want to be able to remove events.
 
 US 04.02.01 As an administrator, I want to be able to remove profiles.
