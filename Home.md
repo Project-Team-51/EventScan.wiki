@@ -10,6 +10,8 @@
 
 ## Project Part 2
 * [[User Stories]]
+* [[UI Mockup]]
+* [[CRC Cards]]
 
 ## Project Part 3
 
