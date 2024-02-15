@@ -1,7 +1,7 @@
 # Welcome to the EventScan wiki!
 
 ## Members:
-* talal2: Talal Khan
+* talal2: TalalK04
 * adzaiane: alec-zaiane
 * afaisal2: abdullahf128
 * sobaia: sobaia
