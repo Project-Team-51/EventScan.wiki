@@ -1,5 +1,5 @@
 ## **Event Classes**
--------------
+
 Event 
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -19,11 +19,9 @@ EventDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connect to firestore DB   | Event  |
-| Add/Remove events from firestore DB | FullDBCollection |
-----------------
+| Add/Remove events from firestore DB | |
 
 ## **Attendees**
--------------
 Attendee
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -32,7 +30,6 @@ Attendee
 | Store individual's email | |
 | Store individual's bio | |
 | Store individual's check-in status | |
-| Store individual's bio | |
 
 AttendeesList
 | Responsibilities  | Collaborators |
@@ -45,5 +42,28 @@ AttendeeDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
+| Add/Remove attendee information | |
 |  | |
+
+## **QR Scannable Codes**
+
+QRCode
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Connects to Firebase | Attendee |
+| Add/Remove attendee information | |
+|  | |
+
+QRGenerator
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Generate a QRCode for events | QRCode |
+|  | Organizer|
+|  | |
+
+Scanner
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Check QRCode | Event |
+| Change attendee check-in status| Attendee |
 |  | |
