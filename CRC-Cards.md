@@ -49,6 +49,9 @@ AttendeeDB
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
 | View attendee list | AttendeesList |
+|  Store organizers login details|      |
+|  Store organizers names  |      |
+|  Store organizers emails |      |
 
 ## **QR Scannable Codes**
 
