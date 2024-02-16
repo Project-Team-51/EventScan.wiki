@@ -37,9 +37,9 @@ AttendeeList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Maintain a list of all users  | Attendee  |
-| Add users from list | Organizer|
-| Remove users from list | Admin |
-| Organize list based on user's role  | |
+| Add attendees from list | Event|
+| Remove attendees from list | Admin |
+
 
 AttendeeDB
 | Responsibilities  | Collaborators |
@@ -53,11 +53,19 @@ AttendeeDB
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
 | View attendee list | AttendeeList |
+| Edit Event| |
 | Store individual's name  | OrganizerDB |
 | Store individual's phone number |  |
 | Store individual's email | |
 | Store individual's bio | |
 | Store individual's profile picture | |
+
+OrganizerList
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Maintain a list of all organizers | Event  |
+| Add organizer from list | Organizer |
+| Remove organizer from list | Admin |
 
 OrganizerDB
 | Responsibilities  | Collaborators |
