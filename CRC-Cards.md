@@ -63,3 +63,10 @@ Scanner
 | ------------- | ------------- |
 | Check QRCode | Event |
 | Change attendee check-in status| Attendee |
+
+## **Geolocation**
+Geolocation
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Shows where the QR the check in is located | UserDB |
+| Attendee location of check-in| Attendee |
