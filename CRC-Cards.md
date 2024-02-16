@@ -16,7 +16,6 @@ EventList
 | Add/Remove events from list  | Admin |
 | Organize events based on time and location  |   |
 
-
 EventDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -109,5 +108,5 @@ Image
 ImageDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Connect to Firebase| Admin |
-| Connect to Firebase| |
+| Connect to Firebase | Image |
+| Add/remove images from DB | Admin |
