@@ -48,7 +48,7 @@ AttendeeDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
-|  | |
+| View attendee list | AttendeesList |
 
 ## **QR Scannable Codes**
 
