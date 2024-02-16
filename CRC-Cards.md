@@ -35,7 +35,7 @@ AttendeesList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Maintain a list of all users  | Attendee  |
-| Add/Remove users from list | Attendee |
+| Add/Remove users from list | Organizer|
 | Organize list based on user's role  | |
 
 AttendeeDB
