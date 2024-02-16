@@ -32,6 +32,9 @@ Attendee
 | Store individual's email | |
 | Store individual's bio | |
 | Store individual's check-in status | |
+| Store individual's location | |
+| Turn on / off location| |
+
 
 ### AttendeeList
 | Responsibilities  | Collaborators |
@@ -55,12 +58,14 @@ Attendee
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
 | View attendee list | AttendeeList |
-| Edit Event| |
-| Store individual's name  | OrganizerDB |
+| Edit Event| OrganizerDB |
+| Store individual's name  | |
 | Store individual's phone number |  |
 | Store individual's email | |
 | Store individual's bio | |
 | Store individual's profile picture | |
+| Store individual's location | |
+| Turn on / off location| |
 
 ### OrganizerList
 | Responsibilities  | Collaborators |
@@ -69,12 +74,14 @@ Attendee
 | Add organizer from list | Organizer |
 | Remove organizer from list | Admin |
 
+
 ### OrganizerDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Organizer |
 | Add organizer information | Admin |
 | Remove organizer information | |
+
 
 # **Administrator**
 ### Admin
@@ -83,7 +90,9 @@ Attendee
 | Edit/Delete events | Event |
 | Delete organizer and attendee profiles| Organizer |
 | Access profile information | Attendee |
-| Access images | |
+| Access images | AttendeeDB |
+| | OrganizerDB |
+| | EventDB |
 
 # **QR Scannable Codes**
 
