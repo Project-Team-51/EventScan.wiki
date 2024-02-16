@@ -49,6 +49,8 @@ Attendee
 | Remove attendee information |  |
 
 # **Organizers**
+
+### Organizers
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
