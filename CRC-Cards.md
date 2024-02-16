@@ -43,7 +43,6 @@ AttendeeDB
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
 | Add/Remove attendee information | |
-|  | |
 
 ## **QR Scannable Codes**
 
@@ -51,19 +50,16 @@ QRCode
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
-| Add/Remove attendee information | |
-|  | |
+| Add/Remove attendee information | Event |
 
 QRGenerator
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Generate a QRCode for events | QRCode |
 |  | Organizer|
-|  | |
 
 Scanner
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Check QRCode | Event |
 | Change attendee check-in status| Attendee |
-|  | |
