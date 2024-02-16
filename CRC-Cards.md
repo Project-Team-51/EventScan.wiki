@@ -44,6 +44,12 @@ AttendeeDB
 | Connects to Firebase | Attendee |
 | Add/Remove attendee information | |
 
+## **Organizer**
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|  | |
+|  | |
+
 ## **QR Scannable Codes**
 
 QRCode
