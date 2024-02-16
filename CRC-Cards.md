@@ -7,20 +7,21 @@ Event
 | Store organizers and attendees | EventDB |
 | Store QRCode  | QRCode |
 | Display event information  | AttendeeList |
-| Display event information  | Admin |
+| | Admin |
 
 EventList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Store list of events | Event  |
-| Add/Remove events from list  | Admin |
+| Remove events from list  | Admin |
 | Organize events based on time and location  |   |
 
 EventDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connect to firestore DB   | Event  |
-| Add/Remove events from firestore DB | Admin |
+| Add events from firestore DB | Admin |
+| Remove events from firestore DB  | |
 
 ## **Attendees**
 Attendee
@@ -36,21 +37,23 @@ AttendeeList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Maintain a list of all users  | Attendee  |
-| Add/Remove users from list | Organizer|
+| Add users from list | Organizer|
+| Remove users from list | Admin |
 | Organize list based on user's role  | |
 
 AttendeeDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
-| Add/Remove attendee information | Admin |
+| Add attendee information | Admin |
+| Remove attendee information |  |
 
 ## **Organizers**
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
 | View attendee list | AttendeeList |
-| Store individual's name   | OrganizerDB |
+| Store individual's name  | OrganizerDB |
 | Store individual's phone number |  |
 | Store individual's email | |
 | Store individual's bio | |
@@ -60,7 +63,8 @@ OrganizerDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Organizer |
-| Add/Remove organizer information | Admin |
+| Add organizer information | Admin |
+| Remove organizer information | |
 
 ## **Administrator**
 Admin
@@ -109,4 +113,5 @@ ImageDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connect to Firebase | Image |
-| Add/remove images from DB | Admin |
+| Add images from DB | Admin |
+| Remove images from DB | |
