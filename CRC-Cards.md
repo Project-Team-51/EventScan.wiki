@@ -44,10 +44,10 @@ AttendeeDB
 | Connects to Firebase | Attendee |
 | Add/Remove attendee information | |
 
-## **Organizer**
+## **Organizers**
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-|  | |
+| Create a randomly generated QR Code for event | QRGenerator |
 |  | |
 
 ## **QR Scannable Codes**
