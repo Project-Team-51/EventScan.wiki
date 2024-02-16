@@ -77,7 +77,7 @@ Admin
 QRCode
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Connects to Firebase | Attendee |
+| Connects code to event | Attendee |
 |  | Event |
 |  | Scanner |
 
