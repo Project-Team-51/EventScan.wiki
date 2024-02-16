@@ -29,7 +29,7 @@ Attendee
 | ------------- | ------------- |
 | Store individual's name   | AttendeeList |
 | Store individual's phone number | AttendeeDB |
-| Store individual's email | |
+| Store individual's email |Geolocation |
 | Store individual's bio | |
 | Store individual's check-in status | |
 | Store individual's location | |
@@ -59,7 +59,7 @@ Attendee
 | Create a randomly generated QR Code for event | QRGenerator |
 | View attendee list | AttendeeList |
 | Edit Event| OrganizerDB |
-| Store individual's name  | |
+| Store individual's name  | Geolocation  |
 | Store individual's phone number |  |
 | Store individual's email | |
 | Store individual's bio | |
