@@ -4,22 +4,24 @@ Event
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Store individual event data  | EventList  |
-| Store organisers and attendees | EventDB |
+| Store organizers and attendees | EventDB |
 | Store QRCode  | QRCode |
-| Display event information  |  |
+| Display event information  | AttendeeList |
+| Display event information  | Admin |
 
 EventList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Store list of events | Event  |
-| Add/Remove events from list  |  |
+| Add/Remove events from list  | Admin |
 | Organize events based on time and location  |   |
+
 
 EventDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connect to firestore DB   | Event  |
-| Add/Remove events from firestore DB | |
+| Add/Remove events from firestore DB | Admin |
 
 ## **Attendees**
 Attendee
@@ -31,7 +33,7 @@ Attendee
 | Store individual's bio | |
 | Store individual's check-in status | |
 
-AttendeesList
+AttendeeList
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Maintain a list of all users  | Attendee  |
@@ -42,16 +44,33 @@ AttendeeDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
-| Add/Remove attendee information | |
+| Add/Remove attendee information | Admin |
 
 ## **Organizers**
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Create a randomly generated QR Code for event | QRGenerator |
-| View attendee list | AttendeesList |
-|  Store organizers login details|      |
-|  Store organizers names  |      |
-|  Store organizers emails |      |
+| View attendee list | AttendeeList |
+| Store individual's name   | OrganizerDB |
+| Store individual's phone number |  |
+| Store individual's email | |
+| Store individual's bio | |
+| Store individual's profile picture | |
+
+OrganizerDB
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Connects to Firebase | Organizer |
+| Add/Remove organizer information | Admin |
+
+## **Administrator**
+Admin
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Edit/Delete events | Event |
+| Delete organizer and attendee profiles| Organizer |
+| Access profile information | Attendee |
+| Access images | Attendee |
 
 ## **QR Scannable Codes**
 
@@ -59,7 +78,8 @@ QRCode
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Firebase | Attendee |
-| Add/Remove attendee information | Event |
+|  | Event |
+|  | Scanner |
 
 QRGenerator
 | Responsibilities  | Collaborators |
@@ -76,4 +96,18 @@ Scanner
 Geolocation
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Shows where the QR the check in is located | UserDB |
+| Shows where the QR the check in is located | QRCode |
+
+## **Images**
+
+Image
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Store image information for events | Event |
+| Store image information for organizers | Organizer |
+
+ImageDB
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Connect to Firebase| Admin |
+| Connect to Firebase| |
