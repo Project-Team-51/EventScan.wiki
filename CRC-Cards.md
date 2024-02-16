@@ -70,7 +70,7 @@ Admin
 | Edit/Delete events | Event |
 | Delete organizer and attendee profiles| Organizer |
 | Access profile information | Attendee |
-| Access images | Attendee |
+| Access images | |
 
 ## **QR Scannable Codes**
 
