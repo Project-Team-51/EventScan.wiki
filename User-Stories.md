@@ -1,4 +1,7 @@
 # Organizer
+
+[Link to Product Backlog](https://github.com/orgs/Project-Team-51/projects/1/views/1)
+
 US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.
 
 US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.
