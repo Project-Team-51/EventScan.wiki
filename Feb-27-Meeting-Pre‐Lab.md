@@ -1,9 +1,14 @@
 ## Attendees:
 Abdullah
+
 Alec
+
 Imaad
+
 Bern
+
 Shadi
+
 Talal
 
 ## Topics:
