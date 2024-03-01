@@ -2,7 +2,7 @@
 
 ## Feb 27, 2024
 
-Start: 5:51 PM 
+Start: 5:51 PM  
 Attendance: Everyone
 
 We discussed how to break the work up:
