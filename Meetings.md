@@ -24,7 +24,7 @@ End: 6:07 PM
 
 ## Feb 27, 2024
  
-Start: 4:00 PM
+Start: 4:00 PM  
 Attendance: Abdullah, Alec, Imaad, Bern, Shadi, Talal
 
 Notes:
