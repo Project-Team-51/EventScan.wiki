@@ -33,3 +33,22 @@ Notes:
 - By our meeting later, Alec and Shadi will make a dependency of user stories so that we can develop a timeline from that
 
 End: 4:18 PM
+
+## Feb 29, 2024
+ 
+Start: 6:06 PM  
+Attendance: Everyone
+
+Notes:
+- We discussed how the work needs to be split up
+- We revised all the user stories and assigned everyone some to everyone
+
+Responsibilities:
+- Talal: Creating new events and generating QR codes as an organizer (US 01.01.01, US 01.07.01)
+- Abdullah: Dealing with attendees, updating their profiles (US 02.02.01, US 02.02.02, US 02.02.03, US 02.06.01)
+- Alec: Attendee event check in through scanning QR code (US 02.01.01)
+- Bern: Deal with Admin functions, removing events, profiles, etc. (US 04.04.01, US 04.03.01, US 04.02.01, US 04.01.01)
+- Imaad: Viewing list of attendees, reusing QR codes (US 01.01.02, US 01.02.01)
+- Shadi: Uploading event details and poster, viewing announcements (US 01.04.01, US 02.04.01)
+
+End: 7:00 PM
