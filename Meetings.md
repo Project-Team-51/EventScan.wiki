@@ -41,7 +41,7 @@ Attendance: Everyone
 
 Notes:
 - We discussed how the work needs to be split up
-- We revised all the user stories and assigned everyone some to everyone
+- We revised all the user stories and assigned some to everyone
 
 Responsibilities:
 - Talal: Creating new events and generating QR codes as an organizer (US 01.01.01, US 01.07.01)
