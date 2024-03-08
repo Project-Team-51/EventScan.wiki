@@ -13,5 +13,5 @@
 
 # References
 - can be found within code at the point of use
-- **Android Application** Used as a reference point for creating profile page
+- **Android Application** was used as a reference point for creating profile page
   - https://github.com/bimalkaf/Android_Chat_Application
