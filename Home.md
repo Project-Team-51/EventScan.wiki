@@ -16,7 +16,7 @@
 ## Project Part 3
 * [UML](https://github.com/Project-Team-51/EventScan/wiki/UML)
 * [[UI Mockup]]
-* [[Documents and Tool use]]
+* [[Tool use and References]]
 ## Project Part 4
 
 ## [Group Meetings](Meetings)
