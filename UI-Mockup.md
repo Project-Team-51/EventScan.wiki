@@ -1,5 +1,8 @@
 ## Project Part 2 Story Board Screen Descriptions
 ![](https://github.com/Project-Team-51/EventScan/blob/main/doc/ui-mockup/frames/fullmockup.png)
+## Project Halfway Point Updated Screens:
+Side by Side comparison, mock-up on left and implemented on right. As many of these screens are heavily subject to change, extensive edits to the full mock-up and use case flow were not made.
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/updatedScreens.png)
 ## Project Part 2 Story Board Use Case Flows:
 ### Login Flow
 ![Login flow](https://github.com/Project-Team-51/EventScan/blob/main/doc/ui-mockup/Action-flows/P2/Login%20Flow.png)
