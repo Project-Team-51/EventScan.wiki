@@ -20,6 +20,23 @@ To keep in mind:
 
 End: 6:07 PM
 
+## Mar 5, 2024
+
+Start: 6:11 PM  
+Attendance: Everyone
+
+Discussed our progress:
+- Bern has started a lot of his code
+- Rest of us are just starting, planning on working on what we discussed last week in our Non-Lab meeting
+
+To keep in mind:
+- Code readability is important, we should use a coding convention so it's easily readable 
+  throughout everyone separate code
+- Make sure to update UML, create javadocs, tests for public classes AT LEAST.
+- Update product backlog as work is being done
+
+End: 6:26 PM
+
 # Non-Lab Meetings
 
 ## Feb 27, 2024
