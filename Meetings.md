@@ -61,7 +61,7 @@ Notes:
 - We revised all the user stories and assigned some to everyone
 
 Responsibilities:
-- Talal: Creating new events and generating QR codes as an organizer (US 01.01.01, US 01.07.01)
+- Talal: Creating new events and generating QR codes as an organizer (US 01.01.01)
 - Abdullah: Dealing with attendees, updating their profiles (US 02.02.01, US 02.02.02, US 02.02.03, US 02.06.01)
 - Alec: Attendee event check in through scanning QR code (US 02.01.01)
 - Bern: Deal with Admin functions, removing events, profiles, etc. (US 04.04.01, US 04.03.01, US 04.02.01, US 04.01.01)
