@@ -14,7 +14,7 @@
 * [[CRC Cards]]
 
 ## Project Part 3
-[UML](https://github.com/Project-Team-51/EventScan/wiki/UML)
+* [UML](https://github.com/Project-Team-51/EventScan/wiki/UML)
 ## Project Part 4
 
 ## [Group Meetings](Meetings)
