@@ -1,3 +1,3 @@
-### **Project Halfway: UML**
+# **Project Halfway: UML**
 
-# UML
+### UML
