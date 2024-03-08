@@ -1,4 +1,4 @@
 # **Project Halfway: UML**
 
 ### UML
-![](doc/UML.jpg)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Main.jpg)
