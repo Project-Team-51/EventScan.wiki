@@ -3,12 +3,14 @@
 \*WIP
 
 The Firestore Firebase contains two collections, `test` (for testing) and `prod` (for production), they both have the same internal layout of sub-collections:
-|    Collection    |       stored object type      | document title |
-|------------------|-------------------------------|----------------|
-|     "events"     | `EventDatabaseRepresentation` |   event ID     |
-|    "attendees"   |  `Attendee` and `Organizer`   |   device ID    |
-| "administrators" |        `Administrator`        |   username     |
+|    Collection    |       stored object type                 | document title |
+|------------------|------------------------------------------|----------------|
+|     "events"     | `EventDatabaseRepresentation`            |   event ID     |
+|    "attendees"   |  `Attendee` and `Organizer`              |   device ID    |
+| "administrators" |        `Administrator`                   |   username     |
+| "qr_codes"       | String, the eventID that this QR targets |   QR data      |
 
+Clarification for the "qr_codes" collection: if a QR code contains the data abc123, there will be a document in the collection called abc123, and the string that document holds is the eventID that that QR code should sign you into
 
 The Firestore storage contains two root folders, `test` (for testing) and `prod` (for production), they both have the same internal layout of sub-folders:
 |    folder   |      stored data    | file name                 |
