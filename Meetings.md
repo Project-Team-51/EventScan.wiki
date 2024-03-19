@@ -80,3 +80,16 @@ Notes:
 - Need to make UML, updated UI mockups, javadocs, and tests before deadline
 
 End: 7:04 PM
+
+## Mar 19, 2024
+ 
+Start: 4:03 PM  
+Attendance: Everyone but Bern (he was sick) 
+
+Notes:
+- Distributed some user stories among ourselves  
+- We will be assigning ourselves stories per week, have a semi hard deadline for yourself for the story your assigned so you can pick up a new one when 
+ completed (for now we can are meeting before Tuesday labs) 
+- ideally we want our code done before the last week so that's when the final touch ups are done
+
+End: 4:31 PM
