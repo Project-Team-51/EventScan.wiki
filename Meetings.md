@@ -37,6 +37,21 @@ To keep in mind:
 
 End: 6:26 PM
 
+## Mar 26, 2024
+ 
+Start: 5:05PM PM  
+Attendance: Everyone but Abdullah he had an urgent matter to attend to  
+
+Notes:
+- Okay progress was made over the last week (soft deadlines as of now) 
+- Database revamp was completed this week by Alec soon all our calls will be changed to use this  
+- We should have a helper class to get the user obj of the person using the class currently (TBD)
+- Next week we should be there in person to so we can run a practice run to make sure we have no technical difficulties 
+- Make tests for big functions along with UI tests for main features 
+- Cover all important features for the final demo (we can write this out step by step)
+
+End Time 5:27PM
+
 # Non-Lab Meetings
 
 ## Feb 27, 2024
@@ -94,17 +109,3 @@ Notes:
 
 End: 4:31 PM
 
-## Mar 26, 2024
- 
-Start: 5:05PM PM  
-Attendance: Everyone but Abdullah he had an urgent matter to attend to  
-
-Notes:
-- Okay progress was made over the last week (soft deadlines as of now) 
-- Database revamp was completed this week by Alec soon all our calls will be changed to use this  
-- We should have a helper class to get the user obj of the person using the class currently (TBD)
-- Next week we should be there in person to so we can run a practice run to make sure we have no technical difficulties 
-- Make tests for big functions along with UI tests for main features 
-- Cover all important features for the final demo (we can write this out step by step)
-
-End Time 5:27PM
