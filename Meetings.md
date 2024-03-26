@@ -93,3 +93,16 @@ Notes:
 - ideally we want our code done before the last week so that's when the final touch ups are done
 
 End: 4:31 PM
+
+## March 26, 2024 
+Start time 5:05PM
+Attendance: Everyone but Abdullah he had an urgent matter to attend to 
+
+- Okay progress was made over the last week (soft deadlines as of now) 
+- Database revamp was completed this week by Alec soon all our calls will be changed to use this  
+- We should have a helper class to get the user obj of the person using the class currently (TBD)
+- Next week we should be there in person to so we can run a practice run to make sure we have no technical difficulties 
+- Make tests for big functions along with UI tests for main features 
+- Cover all important features for the final demo (we can write this out step by step)
+
+End Time 5:27PM
