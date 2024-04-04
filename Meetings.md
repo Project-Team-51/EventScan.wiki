@@ -112,7 +112,7 @@ End: 4:31 PM
 ## April 4, 2024
  
 Start: 7:00 PM  
-Attendance: Everyone but Abdullah (he was sick) 
+Attendance: Everyone attended  
 
 Notes:
 - Distributed some user stories among ourselves  
