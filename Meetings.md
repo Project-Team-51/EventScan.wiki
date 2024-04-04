@@ -109,3 +109,22 @@ Notes:
 
 End: 4:31 PM
 
+## April 4, 2024
+ 
+Start: 7:00 PM  
+Attendance: Everyone but Abdullah (he was sick) 
+
+Notes:
+- Distributed some user stories among ourselves  
+- Bug not allowing organizers to see owned events and attending avents to be displayed properly (should be done soonn) 
+- Map story is the one big one storyboard left over
+- 01.06.01 - Once you have the QR have a save to camera roll or share to others button 
+		- built in for this 
+- Announcements are stored as an array of strings right now 
+		- anouncements will be a seperate collection, the same way as events 
+- UI for the map should be inside where the organizer sees the event details 
+		- when they click on their own event there should be a minimized version of the map where we can open it to a larger map
+
+
+End: 8:00 PM
+
