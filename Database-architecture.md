@@ -9,6 +9,7 @@ The Firestore Firebase contains two collections, `test` (for testing) and `prod`
 |    "attendees"   |  `Attendee` and `Organizer`      |   device ID       |
 | "administrators" |        `Administrator`           |   username        |
 | "qr_links"       | `QRDatabaseEventLink`            |   decoded QR data |
+| "geolocations"   | list of `GeoPoint`               |   event ID        |
 
 Clarification for the "qr_codes" collection: if a QR code contains the data abc123, there will be a document in the collection called abc123, that document holds an object with the type of QR code it is (sign in vs see details), and the event ID that it refers to
 
