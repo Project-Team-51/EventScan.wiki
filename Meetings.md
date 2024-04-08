@@ -52,7 +52,7 @@ Notes:
 
 End Time 5:27PM
 
-Date: Apr 2, 2024
+## Apr 2, 2024
 Start: 5:05PM 
 Attendance: Everyone
 
