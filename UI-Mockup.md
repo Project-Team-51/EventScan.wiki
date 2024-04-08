@@ -16,7 +16,7 @@ Side by Side comparison, mock-up on left and implemented on right. As many of th
 # Final Checkpoint Updated UI
 ![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Untitled301(2).png)
 ## Final updated flows
-![](doc/Group 2.png)
-![](doc/Group 3.png)
-![](doc/Group 1(1).png)
-![](doc/Group 4.png)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%204.png)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%203.png)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%201(1).png)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%204.png)
