@@ -52,6 +52,20 @@ Notes:
 
 End Time 5:27PM
 
+Date: Apr 2, 2024
+Start: 5:05PM 
+Attendance: Everyone
+
+Notes:
+- Okay progress was made over the last week (soft deadlines as of now) 
+- Database revamp was completed 
+- We now have a helper class to get the user obj of the person using the class currently 
+- We ran our app on the projector and it worked
+- Make tests for big functions along with UI tests for main features 
+- Cover all important features for the final demo (we can write this out step by step)
+
+End Time 5:24PM
+
 # Non-Lab Meetings
 
 ## Feb 27, 2024
