@@ -12,3 +12,6 @@ Side by Side comparison, mock-up on left and implemented on right. As many of th
 ![Attendee workflows](https://github.com/Project-Team-51/EventScan/blob/main/doc/ui-mockup/Action-flows/P2/Attendee%20Actions.png)
 ### Organizer Flows
 ![Organizer workflows](https://github.com/Project-Team-51/EventScan/blob/main/doc/ui-mockup/Action-flows/P2/Organizer%20Actions.png)
+
+# Final Checkpoint Updated UI
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Untitled301(2).png)
