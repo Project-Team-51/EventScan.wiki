@@ -19,4 +19,4 @@ Side by Side comparison, mock-up on left and implemented on right. As many of th
 ![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%204.png)
 ![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%203.png)
 ![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%201(1).png)
-![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%204.png)
+![](https://github.com/Project-Team-51/EventScan/blob/main/doc/Group%202.png)
